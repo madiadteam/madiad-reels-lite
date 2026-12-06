@@ -1,0 +1,35 @@
+{
+ "id": "vang-nay",
+ "ten_vi": "Vàng trắng nảy",
+ "chu": {
+  "font": "Paytone One",
+  "co": 92,
+  "mau": "FFFFFF",
+  "vien": 7,
+  "mau_vien": "1B1B1B",
+  "y": 540,
+  "in_hoa": false,
+  "dam": false
+ },
+ "nhan": {
+  "kieu": "to-mau",
+  "co": 112,
+  "mau": "FFD400",
+  "vien": 8,
+  "mau_vien": "1B1B1B"
+ },
+ "hieu_ung": "nay",
+ "tieu_de": {
+  "font": "Paytone One",
+  "file": "PaytoneOne-Regular.ttf"
+ },
+ "mg": {
+  "accent": "#ffd400",
+  "color": "#ffffff",
+  "nen": "#1b1b1b",
+  "chuyen": [
+   "#ffd400",
+   "#ffffff"
+  ]
+ }
+}

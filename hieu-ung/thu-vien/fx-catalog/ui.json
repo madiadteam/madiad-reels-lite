@@ -1,0 +1,195 @@
+{
+ "library": "_tools/overlays/fx-ui.js",
+ "ctx": "FxUI(layer, tl, { stage, plate, plate2, under, thumbs, tiles })",
+ "effects": [
+  {
+   "id": "kineticHook",
+   "name_vi": "Chữ chém đôi",
+   "call": "F.kineticHook({ words = [\"LÀM\", \"NHANH\"], at, dur = 2.2, y = 110, x = 0, w = 1080, safeTop = 380, color = \"#fff\", accent = \"#ffc928\", size = 0 })",
+   "start_s": 1.1,
+   "demo_at_s": 2.1,
+   "when_to_use": "Open a clip with a two-word promise that must land in the first second.",
+   "avoid_when": "The words are long: the stack is sized to end above `safeTop` (y 380), so long words shrink to small type."
+  },
+  {
+   "id": "gravityDrop",
+   "name_vi": "Chữ rơi",
+   "call": "F.gravityDrop({ kicker = \"trọng lực\", word = \"RƠI\", at, dur = 2.4, y = 110, x = 0, w = 1080, safeTop = 380, color = \"#f3ecd9\", accent = \"#ffc928\" })",
+   "start_s": 3.3,
+   "demo_at_s": 4.8,
+   "when_to_use": "Name one concept with an elegant kicker line then a heavy serif word that drops in letter by letter.",
+   "avoid_when": "The word is longer than about 5 letters (it is sized to end above `safeTop`, y 380) or the beat needs to feel urgent rather than playful."
+  },
+  {
+   "id": "predictKeys",
+   "name_vi": "Bàn phím gợi ý",
+   "call": "F.predictKeys({ text = \"Mình muốn học AI\", suggestions = [[...3 words] per word], at, dur = 3.4, y = 1010 })",
+   "start_s": 5.7,
+   "demo_at_s": 8.1,
+   "when_to_use": "Show how a prompt or message gets written, or the idea of predicting what comes next.",
+   "avoid_when": "The text is longer than one short line or the lower third is already taken (it uses y 1010-1600)."
+  },
+  {
+   "id": "letterDive",
+   "name_vi": "Lặn vào chữ",
+   "call": "F.letterDive({ word = \"đi sâu\", at, dur = 2.4, y = 1010, dive = 1, bg = \"#f3ecd9\", ink = \"#16181d\" })",
+   "start_s": 8.9,
+   "demo_at_s": 9.7,
+   "when_to_use": "A chapter change: a full-frame word whose letters show the footage, then zoom into one letter to enter the next part.",
+   "avoid_when": "`dive` must be a thick vertical stem (i, l, t); on letters with a counter the zoom ends on cream and fades instead of footage."
+  },
+  {
+   "id": "layerExplode",
+   "name_vi": "Tách lớp 3D",
+   "call": "F.layerExplode({ at, dur = 2.6, labels = [\"LỚP 1 · QUAY\",\"LỚP 2 · KÍNH\",\"LỚP 3 · GIAO DIỆN\",\"LỚP 4 · CHỮ\"], word = \"tầng\" })",
+   "start_s": 11.3,
+   "demo_at_s": 12.4,
+   "when_to_use": "Explain that a video is built from layers (footage, interface, text) while showing depth.",
+   "avoid_when": "The footage must stay readable: the frame shrinks to 76% and is covered by a big word, so not on a line that carries the message."
+  },
+  {
+   "id": "bladeSlice",
+   "name_vi": "Lưỡi cắt",
+   "call": "F.bladeSlice({ at, dur = 2.0, angle = -26, shift = 36 })",
+   "start_s": 13.9,
+   "demo_at_s": 14.6,
+   "when_to_use": "A hard accent on a cut line, a turn in the argument, or a 'cutting through' idea.",
+   "avoid_when": "Needs the second video element (plate2); never together with another effect that clips or moves the plate."
+  },
+  {
+   "id": "rackFocus",
+   "name_vi": "Chuyển nét",
+   "call": "F.rackFocus({ kicker = \"TIÊU ĐIỂM\", title = \"Nét ở chữ, mờ ở nền\", text = \"Kéo nét sang điều cần nhớ\", at, dur = 2.4, y = 1230, blur = 16 })",
+   "start_s": 15.9,
+   "demo_at_s": 17.1,
+   "when_to_use": "Make one sentence the only sharp thing on screen while the speaker softens behind it.",
+   "avoid_when": "The speaker's expression carries the beat, because the footage is blurred for the whole effect."
+  },
+  {
+   "id": "paperTear",
+   "name_vi": "Xé giấy",
+   "call": "F.paperTear({ kicker = \"TRANG MỚI\", word = \"lật trang\", at, dur = 2.2, color = \"#ffc928\", ink = \"#16181d\" })",
+   "start_s": 18.3,
+   "demo_at_s": 19.3,
+   "when_to_use": "Turn to the next topic or reveal a bold coloured message under the footage.",
+   "avoid_when": "A calm, serious moment; the torn edge is loud and lands as a jump cut."
+  },
+  {
+   "id": "storyboardDeck",
+   "name_vi": "Dải cảnh",
+   "call": "F.storyboardDeck({ count = 5, label = \"Kịch bản · 5 cảnh\", at, dur = 2.6, y = 1240, thumbs })",
+   "start_s": 20.5,
+   "demo_at_s": 22.2,
+   "when_to_use": "Talk about a plan, a storyboard, a sequence of shots or steps.",
+   "avoid_when": "There are no thumbnails to show; empty gradient cards say nothing."
+  },
+  {
+   "id": "iconStrike",
+   "name_vi": "Gạch biểu tượng",
+   "call": "F.iconStrike({ names = [\"Cắt\",\"Chỉnh\",\"Xuất\"], label = \"gạch bỏ\", at, dur = 2.4, y = 230, x = 50 })",
+   "start_s": 23.1,
+   "demo_at_s": 24.5,
+   "when_to_use": "Say 'you no longer need these tools' with generic app icons crossed out one by one.",
+   "avoid_when": "You mean a real, named product: the icons are generic glyphs and must never be swapped for real brand logos."
+  },
+  {
+   "id": "fileDrop",
+   "name_vi": "Thả tệp",
+   "call": "F.fileDrop({ zone = \"Thả video vào đây\", file = \"clip-tho-01.mp4\", meta = \"00:15 · 38 MB\", ok = \"Đã nhận\", at, dur = 3.0, x = 70, y = 130, thumb })",
+   "start_s": 25.5,
+   "demo_at_s": 27.4,
+   "when_to_use": "Introduce the first step of a workflow: send in the raw footage.",
+   "avoid_when": "The speaker leans toward the top-left corner; the zone sits at y 130-470."
+  },
+  {
+   "id": "nleTimeline",
+   "name_vi": "Dòng thời gian",
+   "call": "F.nleTimeline({ at, dur = 3.4, y = 1150, title = \"Dòng thời gian\", tc = \"00:00:12:08\" })",
+   "start_s": 28.1,
+   "demo_at_s": 30.4,
+   "when_to_use": "Explain editing, cutting or assembling: tracks, clips, waveform and a moving playhead.",
+   "avoid_when": "The speaker gestures in the lower third; the panel hides everything below y 1150."
+  },
+  {
+   "id": "jiggleDelete",
+   "name_vi": "Xóa rung lắc",
+   "call": "F.jiggleDelete({ names = [\"Cắt\",\"Chỉnh\",\"Âm\",\"Xuất\"], head = \"CHẾ ĐỘ SỬA\", done = \"Xong\", del = 1, at, dur = 3.0, y = 1250 })",
+   "start_s": 31.3,
+   "demo_at_s": 32.6,
+   "when_to_use": "Show removing one tool from a stack, simplifying or 'delete what you do not need'.",
+   "avoid_when": "The point is adding something; the animation reads as removal."
+  },
+  {
+   "id": "gradeSlider",
+   "name_vi": "Trước và sau",
+   "call": "F.gradeSlider({ before = \"TRƯỚC\", after = \"SAU\", filter = \"sepia(.7) saturate(2.4) hue-rotate(-22deg) contrast(1.4) brightness(.82)\", at, dur = 2.6, hy = 1480 })",
+   "start_s": 34.1,
+   "demo_at_s": 35.1,
+   "when_to_use": "Show a colour grade or any before/after difference on the footage itself.",
+   "avoid_when": "The footage is already heavily graded; the filter needs room to differ visibly."
+  },
+  {
+   "id": "eyedropperGrade",
+   "name_vi": "Ống hút màu",
+   "call": "F.eyedropperGrade({ points = [{ x, y, hex } x4], head = \"MẪU MÀU\", at, dur = 3.4, y = 1470 })",
+   "start_s": 36.7,
+   "demo_at_s": 39.2,
+   "when_to_use": "Talk about colour, palettes or matching a look: the dropper samples four real points.",
+   "avoid_when": "The hex codes were not sampled from the real frame at that time; sample with sample_colors.py and hard-code them."
+  },
+  {
+   "id": "filmLook",
+   "name_vi": "Màu phim",
+   "call": "F.filmLook({ label = \"PHIM 35 MM\", at, dur = 2.6, fps = 12 })",
+   "start_s": 39.7,
+   "demo_at_s": 41.0,
+   "when_to_use": "Give a clip a nostalgic, filmic feel for a story or memory.",
+   "avoid_when": "The clip is already dark or low-bitrate; grain and vignette will crush it."
+  },
+  {
+   "id": "playingGrid",
+   "name_vi": "Lưới video",
+   "call": "F.playingGrid({ labels = [6 strings], tiles, at, dur = 2.8, x = 30, y = 120 })",
+   "start_s": 42.3,
+   "demo_at_s": 43.7,
+   "when_to_use": "Show several examples or episodes at once next to the speaker.",
+   "avoid_when": "The tiles have no distinct footage; identical tiles look broken."
+  },
+  {
+   "id": "reelFeed",
+   "name_vi": "Cuộn video",
+   "call": "F.reelFeed({ cards = [{ handle, cap, likes } x3], at, dur = 3.2, x = 50, y = 1000, thumbs })",
+   "start_s": 44.9,
+   "demo_at_s": 46.8,
+   "when_to_use": "Talk about short video feeds, content ideas or what the audience scrolls past.",
+   "avoid_when": "The handles or captions would read as real accounts; keep them clearly fake or the brand's own."
+  },
+  {
+   "id": "videoCard",
+   "name_vi": "Thẻ video",
+   "call": "F.videoCard({ title = \"Video card\", sub = \"Bản quay thô\", time = \"0:08 / 0:15\", at, dur = 2.6, top = 170, scale = 0.62, shiftX = -150 })",
+   "start_s": 47.9,
+   "demo_at_s": 49.3,
+   "when_to_use": "Frame the footage as an artefact ('the raw take') and then return to it full screen.",
+   "avoid_when": "A caption or other overlay must stay at full frame; the footage is a 62% card for most of the effect."
+  },
+  {
+   "id": "commentCTA",
+   "name_vi": "Bình luận",
+   "call": "F.commentCTA({ text = \"EDIT\", name = \"bạn\", handle = \"kenh\", reply = \"Đã gửi, kiểm tra tin nhắn nhé\", ph = \"Viết bình luận…\", at, dur = 3.4, y = 1250 })",
+   "start_s": 50.5,
+   "demo_at_s": 53.3,
+   "when_to_use": "End the clip with a comment-keyword call to action and a creator reply.",
+   "avoid_when": "The keyword does not trigger an automatic reply in the real channel; the animation then promises something false."
+  },
+  {
+   "id": "commentDrop2",
+   "name_vi": "Bình luận rơi chữ",
+   "call": "F.commentDrop2({ text = \"EDIT\", ph = \"Viết bình luận…\", at, dur = 2.8, y = 1260, x = 14 })",
+   "start_s": 53.9,
+   "demo_at_s": 56.1,
+   "when_to_use": "Same call to action as commentCTA with more energy: big letters fall into the field.",
+   "avoid_when": "The keyword is longer than 5 letters; the falling letters run out of room on the left margin."
+  }
+ ]
+}

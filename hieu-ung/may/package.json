@@ -1,0 +1,6 @@
+{
+  "name": "reels-lite-hieu-ung",
+  "private": true,
+  "description": "Máy vẽ hiệu ứng: Hyperframes (Apache-2.0) + GSAP (GreenSock Standard License, tải từ npm về máy người dùng, không nằm trong repo).",
+  "dependencies": { "hyperframes": "0.6.99", "gsap": "3.14.2" }
+}

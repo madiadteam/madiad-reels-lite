@@ -1,0 +1,93 @@
+/* mg.css — styles for mg.js (intro/outro presets + cut transitions), 1080x1920 video layer, generic. Safe area for anything readable: y 100..1620. */
+.mg-dim { position: absolute; inset: 0; background: #000; }
+.mg-ik { position: absolute; left: 0; width: 1080px; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.mg-ik-l { font-family: "Be Vietnam Pro", sans-serif; font-weight: 900; line-height: 1.05; letter-spacing: -0.02em; text-transform: uppercase; text-shadow: 0 8px 0 rgba(0,0,0,.35); white-space: nowrap; }
+.mg-il { position: absolute; left: 0; width: 1080px; display: flex; flex-direction: column; align-items: center; }
+.mg-il-ring { position: absolute; top: -170px; width: 340px; height: 340px; border-radius: 50%; border: 14px solid #ffc928; box-sizing: border-box; }
+.mg-il-img { position: absolute; top: -130px; width: 260px; height: 260px; object-fit: contain; }
+.mg-il-t { margin-top: 210px; font-family: "Be Vietnam Pro", sans-serif; font-weight: 800; font-size: 78px; text-align: center; text-shadow: 0 4px 18px rgba(0,0,0,.55); padding: 0 60px; }
+.mg-lt { position: absolute; left: 60px; width: 960px; }
+.mg-lt-bar { width: 12px; height: 150px; position: absolute; left: 0; top: 0; transform-origin: top; }
+.mg-lt-n { margin-left: 36px; font-family: "Be Vietnam Pro", sans-serif; font-weight: 800; font-size: 72px; color: #fff; text-shadow: 0 3px 14px rgba(0,0,0,.6); }
+.mg-lt-s { margin-left: 36px; font-family: "Be Vietnam Pro", sans-serif; font-weight: 500; font-size: 42px; color: #f3ecd9; text-shadow: 0 3px 12px rgba(0,0,0,.6); }
+.mg-oc { position: absolute; left: 60px; right: 60px; bottom: 320px; padding: 46px 40px; border-radius: 34px; display: flex; flex-direction: column; align-items: center; gap: 10px; box-shadow: 0 20px 60px rgba(0,0,0,.35); }
+.mg-oc-img { width: 180px; height: 180px; object-fit: contain; margin-bottom: 8px; }
+.mg-oc-t { font-family: "Be Vietnam Pro", sans-serif; font-weight: 900; font-size: 70px; text-align: center; line-height: 1.1; }
+.mg-oc-s { font-family: "Be Vietnam Pro", sans-serif; font-weight: 600; font-size: 50px; text-align: center; line-height: 1.15; }
+.mg-of { position: absolute; left: 0; width: 1080px; display: flex; flex-direction: column; align-items: center; gap: 18px; }
+.mg-of-p { font-family: "Be Vietnam Pro", sans-serif; font-weight: 900; font-size: 64px; padding: 22px 64px; border-radius: 999px; box-shadow: 0 12px 40px rgba(0,0,0,.35); }
+.mg-of-h { font-family: "Be Vietnam Pro", sans-serif; font-weight: 700; font-size: 52px; color: #fff; text-shadow: 0 3px 14px rgba(0,0,0,.6); }
+.mg-co { position: absolute; inset: 0; }
+.mg-co-dot { position: absolute; width: 36px; height: 36px; border-radius: 50%; border: 8px solid #d9262e; background: rgba(255,255,255,.9); box-sizing: border-box; }
+.mg-co-line { position: absolute; height: 6px; border-radius: 3px; }
+.mg-co-lab { position: absolute; width: 400px; padding: 16px 22px; border-radius: 18px; font-family: "Be Vietnam Pro", sans-serif; font-weight: 800; font-size: 44px; line-height: 1.15; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+.mg-pin { position: absolute; left: 50px; display: flex; align-items: center; gap: 0; }
+.mg-pin-i { width: 64px; height: 64px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); box-shadow: 0 6px 16px rgba(0,0,0,.35); }
+.mg-pin-t { margin-left: 18px; padding: 12px 26px; background: #ffffff; color: #16181d; border-radius: 14px; font-family: "Be Vietnam Pro", sans-serif; font-weight: 800; font-size: 50px; box-shadow: 0 8px 24px rgba(0,0,0,.3); }
+.mg-pt { position: absolute; left: 0; width: 1080px; display: flex; flex-direction: column; align-items: center; }
+.mg-pt-t { font-family: "Be Vietnam Pro", sans-serif; font-weight: 900; line-height: 1.05; text-align: center; padding: 0 60px; paint-order: stroke fill; text-shadow: 0 8px 20px rgba(0,0,0,.35); }
+.mg-pt-s { margin-top: 10px; font-family: "Be Vietnam Pro", sans-serif; font-weight: 700; font-size: 46px; color: #fff; text-shadow: 0 3px 12px rgba(0,0,0,.6); }
+.mg-fc { position: absolute; left: 0; width: 1080px; height: 560px; }
+.mg-fc-c { position: absolute; left: 140px; top: 0; width: 800px; height: 540px; border-radius: 30px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,.4); }
+.mg-fc-img { position: absolute; left: 0; top: 0; width: 800px; height: 380px; background-size: cover; background-position: center; }
+.mg-fc-n { position: absolute; left: 30px; top: 400px; font-family: "Be Vietnam Pro", sans-serif; font-weight: 900; font-size: 44px; opacity: .5; }
+.mg-fc-t { position: absolute; left: 120px; right: 30px; top: 392px; font-family: "Be Vietnam Pro", sans-serif; font-weight: 800; font-size: 54px; line-height: 1.1; }
+/* text card (no footage frame): big number + big word, accent stripe  */
+.mg-fc-c.mg-fc-chu { height: 340px; top: 100px; }
+.mg-fc-chu .mg-fc-stripe { position: absolute; left: 0; top: 0; bottom: 0; width: 26px; }
+.mg-fc-chu .mg-fc-n { left: 50px; top: 50%; transform: translateY(-50%); font-size: 120px; opacity: .18; }
+.mg-fc-chu .mg-fc-t { left: 240px; right: 40px; top: 50%; transform: translateY(-50%); font-family: var(--mg-font, "Be Vietnam Pro"), "Be Vietnam Pro", sans-serif; font-weight: 900; font-size: 84px; line-height: 1.05; }
+.mg-sp { position: absolute; inset: 0; }
+.mg-sn { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.mg-sn-f { position: absolute; top: 0; border-radius: 50%; box-shadow: 0 0 10px 2px rgba(255,255,255,.6); }
+.mg-sp-s { position: absolute; width: 34px; height: 34px; border-radius: 4px; box-shadow: 0 0 26px 10px rgba(255,255,255,.85); }
+.mg-pip { position: absolute; width: 400px; height: 520px; border: 10px solid #ffffff; border-radius: 26px; overflow: hidden; box-shadow: 0 16px 50px rgba(0,0,0,.45); z-index: 4; }
+.mg-pip video { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; }
+.mg-panel { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.mg-strip { position: absolute; left: 0; width: 1080px; }
+.mg-leak { position: absolute; left: -660px; top: -240px; width: 2400px; height: 2400px; mix-blend-mode: screen; }
+/* reveal intros, iris / curtain transitions, badge, checklist. Title font = the reel's text style. */
+.mg-tf { font-family: var(--mg-font, "Be Vietnam Pro"), "Be Vietnam Pro", sans-serif; font-weight: 900; line-height: 1.08; white-space: nowrap; }
+.mg-rv, .mg-sl, .mg-bx, .mg-ty { position: absolute; left: 0; width: 1080px; display: flex; flex-direction: column; align-items: center; }
+.mg-rv-k, .mg-bx-k { font-family: "Be Vietnam Pro", sans-serif; font-weight: 800; font-size: 40px; padding: 10px 28px; border-radius: 12px; margin-bottom: 18px; text-transform: uppercase; box-shadow: 0 8px 24px rgba(0,0,0,.35); }
+.mg-rv-w { position: relative; overflow: hidden; padding: 4px 14px; }
+.mg-rv-t { position: relative; text-shadow: 0 6px 22px rgba(0,0,0,.45); }
+.mg-rv-bar { position: absolute; inset: 0; }
+.mg-rv-u { width: 520px; height: 12px; border-radius: 6px; margin-top: 14px; }
+.mg-rv-s { margin-top: 22px; font-family: "Be Vietnam Pro", sans-serif; font-weight: 700; font-size: 50px; text-align: center; padding: 0 70px; text-shadow: 0 3px 14px rgba(0,0,0,.6); }
+.mg-rv-sw { display: inline-block; margin: 0 9px; }
+.mg-sp-p { position: absolute; left: 0; width: 1080px; height: 960px; }
+.mg-sp-top { top: 0; } .mg-sp-bot { top: 960px; }
+.mg-sl-k { font-family: "Be Vietnam Pro", sans-serif; font-weight: 800; font-size: 40px; text-transform: uppercase; margin-bottom: 14px; text-shadow: 0 3px 12px rgba(0,0,0,.6); }
+.mg-sl-r { display: flex; justify-content: center; text-shadow: 0 6px 22px rgba(0,0,0,.45); }
+.mg-sl-m { display: inline-block; overflow: hidden; padding: 0 1px; }
+.mg-sl-c { display: inline-block; }
+.mg-sl-line { width: 600px; height: 10px; border-radius: 5px; margin-top: 16px; }
+.mg-bx-svg { position: absolute; left: 80px; top: 0; }
+.mg-bx-in { position: relative; width: 900px; margin-top: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; overflow: hidden; }
+.mg-bx-t { text-shadow: 0 6px 22px rgba(0,0,0,.45); }
+.mg-bx-k { position: absolute; left: 110px; top: -40px; margin: 0; }
+.mg-ty-k { font-family: "Be Vietnam Pro", sans-serif; font-weight: 800; font-size: 40px; text-transform: uppercase; margin-bottom: 12px; }
+.mg-ty-r { position: relative; isolation: isolate; display: flex; justify-content: center; padding: 2px 18px; margin: 4px 0; text-shadow: 0 5px 18px rgba(0,0,0,.4); }
+.mg-ty-mk { position: absolute; inset: 0; z-index: -1; border-radius: 10px; }
+.mg-ty-c { display: inline-block; }
+.mg-ty-cur { display: inline-block; width: 0.12em; height: 1em; margin-left: 6px; align-self: center; }
+/* iris grows from the bottom-right corner, never centred on a face */
+.mg-iris { position: absolute; left: -1220px; top: -380px; width: 4600px; height: 4600px; border-radius: 50%; transform-origin: 50% 50%; }
+.mg-plate { position: absolute; left: 0; width: 1080px; background: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,.5) 22%, rgba(0,0,0,.5) 78%, rgba(0,0,0,0) 100%); }
+.mg-strip-v { position: absolute; top: 0; height: 1920px; }
+.mg-bd { position: absolute; width: 300px; height: 300px; display: flex; align-items: center; justify-content: center; z-index: 3; }
+.mg-bd-s { position: absolute; left: 45px; top: 45px; width: 210px; height: 210px; border-radius: 22px; box-shadow: 0 10px 30px rgba(0,0,0,.3); }
+.mg-bd-t { position: relative; text-align: center; white-space: normal; max-width: 220px; line-height: 1.05; }
+.mg-ck { position: absolute; left: 110px; width: 860px; padding: 30px 40px; border-radius: 30px; box-shadow: 0 18px 50px rgba(0,0,0,.35); display: flex; flex-direction: column; gap: 18px; }
+.mg-ck-r { display: flex; align-items: center; gap: 22px; }
+.mg-ck-c { width: 58px; height: 58px; border-radius: 50%; flex: none; position: relative; }
+.mg-ck-c::after { content: ""; position: absolute; left: 19px; top: 9px; width: 16px; height: 30px; border: solid #fff; border-width: 0 8px 8px 0; transform: rotate(45deg); }
+.mg-th-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.05) 0%, rgba(0,0,0,.5) 30%, rgba(0,0,0,.5) 62%, rgba(0,0,0,.05) 100%); }
+.mg-th { position: absolute; left: 0; width: 1080px; display: flex; flex-direction: column; align-items: center; }
+.mg-th-t { text-shadow: 0 8px 26px rgba(0,0,0,.55); -webkit-text-stroke: 2px rgba(0,0,0,.35); paint-order: stroke fill; }
+.mg-shine { position: absolute; left: -200px; top: -400px; width: 700px; height: 2800px; transform: rotate(18deg); background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.55) 50%, rgba(255,255,255,0) 100%); mix-blend-mode: screen; }
+.mg-cf { position: absolute; left: 540px; top: 1800px; width: 0; height: 0; }
+.mg-cf-p { position: absolute; width: 22px; height: 34px; border-radius: 4px; }
+.mg-rays { position: absolute; left: -660px; top: -240px; width: 2400px; height: 2400px; border-radius: 50%; mix-blend-mode: screen; }
+.mg-ck-t { font-family: "Be Vietnam Pro", sans-serif; font-weight: 800; font-size: 50px; line-height: 1.12; }

@@ -1,0 +1,261 @@
+{
+ "_ghi_chu": "Bảng số hiệu ứng. Người dùng nói «mở đầu số 2, chữ kiểu số 5, chuyển cảnh số 7, hiệu ứng số 9» thì AI tra số ở đây rồi ghi vào kế hoạch (cột ghi_vao). Số KHÔNG BAO GIỜ đổi nghĩa: thêm cái mới thì thêm số mới ở cuối nhóm. Clip mẫu đánh số: mau/BANG-HIEU-UNG.mp4. Bảng đọc được: docs/BANG-HIEU-UNG.md.",
+ "nhom": [
+  {
+   "id": "bia",
+   "ten": "Ảnh bìa (thumbnail)",
+   "noi": "ảnh bìa",
+   "ghi_vao": "anh_bia / bia_chu",
+   "muc": [
+    {
+     "so": 1,
+     "id": "thumbCard",
+     "ten": "Ảnh sản phẩm + chữ hook to, giây đầu clip"
+    }
+   ]
+  },
+  {
+   "id": "mo-dau",
+   "ten": "Mở đầu",
+   "noi": "mở đầu số",
+   "ghi_vao": "mo_dau_mg.ten",
+   "muc": [
+    {
+     "so": 1,
+     "id": "introReveal",
+     "ten": "Thanh màu quét lộ chữ"
+    },
+    {
+     "so": 2,
+     "id": "introSplit",
+     "ten": "Màn tách đôi, chữ trồi từng ký tự"
+    },
+    {
+     "so": 3,
+     "id": "introBox",
+     "ten": "Khung tự vẽ, chữ trượt vào"
+    },
+    {
+     "so": 4,
+     "id": "introType",
+     "ten": "Gõ chữ từng ký tự + bút dạ quang"
+    }
+   ]
+  },
+  {
+   "id": "chu",
+   "ten": "Kiểu chữ",
+   "noi": "chữ kiểu số",
+   "ghi_vao": "phong_chu",
+   "muc": [
+    {
+     "so": 1,
+     "id": "do-vien-vang",
+     "ten": "Đỏ viền vàng"
+    },
+    {
+     "so": 2,
+     "id": "vang-nay",
+     "ten": "Vàng trắng nảy"
+    },
+    {
+     "so": 3,
+     "id": "the-xanh",
+     "ten": "Thẻ xanh trượt lên"
+    },
+    {
+     "so": 4,
+     "id": "in-hoa-go-chu",
+     "ten": "In hoa, hiện từng chữ theo lời nói"
+    },
+    {
+     "so": 5,
+     "id": "hong-sale",
+     "ten": "Nền hồng khuyến mãi"
+    },
+    {
+     "so": 6,
+     "id": "tay-viet-am",
+     "ten": "Viết tay màu kem"
+    }
+   ]
+  },
+  {
+   "id": "chuyen-canh",
+   "ten": "Chuyển cảnh",
+   "noi": "chuyển cảnh số",
+   "ghi_vao": "doan[].chuyen",
+   "muc": [
+    {
+     "so": 1,
+     "id": "che-mau",
+     "ten": "Mảng màu che"
+    },
+    {
+     "so": 2,
+     "id": "khoi",
+     "ten": "Dải màu so le"
+    },
+    {
+     "so": 3,
+     "id": "mo-nhoe",
+     "ten": "Mờ nhòe"
+    },
+    {
+     "so": 4,
+     "id": "zoom-xuyen",
+     "ten": "Zoom xuyên"
+    },
+    {
+     "so": 5,
+     "id": "anh-sang",
+     "ten": "Lóe sáng"
+    },
+    {
+     "so": 6,
+     "id": "quet",
+     "ten": "Lia nhanh"
+    },
+    {
+     "so": 7,
+     "id": "vong-tron",
+     "ten": "Vòng tròn mở ra"
+    },
+    {
+     "so": 8,
+     "id": "rem",
+     "ten": "Rèm dọc rơi xuống"
+    }
+   ]
+  },
+  {
+   "id": "hieu-ung",
+   "ten": "Hiệu ứng trong clip",
+   "noi": "hiệu ứng số",
+   "ghi_vao": "doan[].hieu_ung.ten (chen: doan[].chen)",
+   "muc": [
+    {
+     "so": 1,
+     "id": "giant",
+     "ten": "Chữ thật to 1–2 từ"
+    },
+    {
+     "so": 2,
+     "id": "title",
+     "ten": "Thẻ tên phần"
+    },
+    {
+     "so": 3,
+     "id": "list",
+     "ten": "Bảng lợi ích"
+    },
+    {
+     "so": 4,
+     "id": "rackFocus",
+     "ten": "Câu lợi ích, nền mờ"
+    },
+    {
+     "so": 5,
+     "id": "paperTear",
+     "ten": "Xé giấy sang ý mới"
+    },
+    {
+     "so": 6,
+     "id": "bladeSlice",
+     "ten": "Nhát cắt nhấn mạnh"
+    },
+    {
+     "so": 7,
+     "id": "productTitle",
+     "ten": "Tên sản phẩm to"
+    },
+    {
+     "so": 8,
+     "id": "callout",
+     "ten": "Mũi tên chỉ tính năng"
+    },
+    {
+     "so": 9,
+     "id": "pinLabel",
+     "ten": "Ghim nhãn thông số"
+    },
+    {
+     "so": 10,
+     "id": "featureCarousel",
+     "ten": "Thẻ tính năng lướt qua"
+    },
+    {
+     "so": 11,
+     "id": "badge",
+     "ten": "Nhãn dán ngôi sao"
+    },
+    {
+     "so": 12,
+     "id": "checklist",
+     "ten": "Thẻ tích từng điểm"
+    },
+    {
+     "so": 13,
+     "id": "sparkle",
+     "ten": "Lấp lánh"
+    },
+    {
+     "so": 14,
+     "id": "chen",
+     "ten": "Khung nhỏ cảnh cận ở góc"
+    },
+    {
+     "so": 15,
+     "id": "snow",
+     "ten": "Tuyết rơi"
+    }
+   ]
+  },
+  {
+   "id": "diem-nhan",
+   "ten": "Điểm nhấn mở đầu và kết",
+   "noi": "điểm nhấn số",
+   "ghi_vao": "mo_dau_hieu_ung / ket_hieu_ung",
+   "muc": [
+    {
+     "so": 1,
+     "id": "shine",
+     "ten": "Vệt sáng quét qua (mở đầu)"
+    },
+    {
+     "so": 2,
+     "id": "sparkle",
+     "ten": "Lấp lánh (mở đầu hoặc kết)"
+    },
+    {
+     "so": 3,
+     "id": "confetti",
+     "ten": "Pháo giấy (kết)"
+    },
+    {
+     "so": 4,
+     "id": "rays",
+     "ten": "Tia sáng (kết)"
+    }
+   ]
+  },
+  {
+   "id": "ket",
+   "ten": "Kết",
+   "noi": "kết số",
+   "ghi_vao": "ket_mg.ten",
+   "muc": [
+    {
+     "so": 1,
+     "id": "outroCard",
+     "ten": "Thẻ cửa hàng + nút theo dõi"
+    },
+    {
+     "so": 2,
+     "id": "outroFollow",
+     "ten": "Nút theo dõi (kênh cá nhân)"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+lam-viec/
+thanh-pham/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store

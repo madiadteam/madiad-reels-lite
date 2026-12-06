@@ -1,0 +1,58 @@
+{
+  "library": "mg.js + mg.css: motion-graphics intro / outro presets, cut transitions, feature effects; generic (no brand assets)",
+  "plan": {
+    "mo_dau_mg": "top level: { \"ten\": \"<reveal intro id>\", \"lines\": [...], \"sub\": \"...\", \"kicker\": \"...\" } - the opening build-up reveal",
+    "ket_mg": "top level: { \"ten\": \"<outro id>\", ...params } - replaces the plain closing box",
+    "chuyen": "per scene: one of the transition ids below = the transition INTO that scene (on the cut)",
+    "phong_chu": "top level: the text style id from cong-cu\\reels\\phong-chu (font, colours, keyword look, caption animation); the machine swaps a style the shop's last 4 reels used"
+  },
+  "intro": [
+    { "id": "introReveal", "reveal": true, "name_vi": "Thanh màu quét lộ chữ", "call": "{ \"ten\": \"introReveal\", \"lines\": [\"dòng 1\", \"dòng 2\"], \"sub\": \"dòng phụ\", \"kicker\": \"nhãn nhỏ\" }",
+      "when_to_use": "Nhãn nhỏ bật ra, từng dòng tiêu đề được thanh màu quét qua rồi lộ ra, gạch chân kéo dài, dòng phụ hiện từng chữ. Hợp clip sản phẩm, câu hook mạnh.",
+      "avoid_when": "-" },
+    { "id": "introSplit", "reveal": true, "name_vi": "Màn tách đôi, chữ trồi từng ký tự", "call": "{ \"ten\": \"introSplit\", \"lines\": [\"dòng 1\", \"dòng 2\"], \"sub\": \"dòng phụ\", \"kicker\": \"tên hãng\" }",
+      "when_to_use": "Hai mảng màu che kín rồi tách lên/xuống mở ra cảnh quay, tiêu đề trồi lên từng ký tự. Hợp máy móc, đồ điện, mở hộp.",
+      "avoid_when": "Tiêu đề dài hơn ~16 ký tự một dòng." },
+    { "id": "introBox", "reveal": true, "name_vi": "Khung tự vẽ, chữ trượt vào", "call": "{ \"ten\": \"introBox\", \"lines\": [\"dòng 1\", \"dòng 2\"], \"sub\": \"dòng phụ\", \"kicker\": \"Review\" }",
+      "when_to_use": "Khung bo góc tự vẽ quanh tiêu đề, chữ trượt vào trong khung, nhãn đáp xuống góc. Hợp clip review, so sánh, giới thiệu một mẫu.",
+      "avoid_when": "-" },
+    { "id": "introType", "reveal": true, "name_vi": "Gõ chữ từng ký tự + bút dạ quang", "call": "{ \"ten\": \"introType\", \"lines\": [\"dòng 1\", \"dòng 2\"], \"sub\": \"dòng phụ\" }",
+      "when_to_use": "Chữ hiện như đang gõ, con trỏ nhấp nháy, dòng cuối được tô dạ quang. Hợp clip đời thường, kể chuyện, mẹo dùng.",
+      "avoid_when": "-" },
+    { "id": "introKinetic", "name_vi": "Chữ đập vào (cũ)", "call": "{ \"ten\": \"introKinetic\", \"lines\": [\"1-3 dòng\"] }",
+      "when_to_use": "Kiểu cũ: máy tự đổi sang một kiểu reveal.", "avoid_when": "Luôn: dùng một kiểu reveal ở trên." },
+    { "id": "introLogo", "name_vi": "Hiện tên / logo (cũ)", "call": "{ \"ten\": \"introLogo\", \"text\": \"tên\" }",
+      "when_to_use": "Kiểu cũ: máy tự đổi sang một kiểu reveal, giữ chữ.", "avoid_when": "Luôn." },
+    { "id": "introLowerThird", "name_vi": "Thanh tên góc dưới (cũ)", "call": "{ \"ten\": \"introLowerThird\", \"name\": \"tên\" }",
+      "when_to_use": "Kiểu cũ: máy tự đổi sang một kiểu reveal, giữ chữ.", "avoid_when": "Luôn." }
+  ],
+  "outro": [
+    { "id": "outroCard", "name_vi": "Thẻ kết trượt lên", "call": "{ \"ten\": \"outroCard\", \"lines\": [\"dòng 1\", \"dòng 2\"], \"logo\": true, \"color\": \"#d9262e\" }",
+      "when_to_use": "Clip bán hàng: tên + địa chỉ cửa hàng (bỏ lines thì máy dùng câu kết của cửa hàng trong cài đặt).",
+      "avoid_when": "Clip kênh cá nhân không bán hàng." },
+    { "id": "outroFollow", "name_vi": "Nút theo dõi", "call": "{ \"ten\": \"outroFollow\", \"text\": \"Theo dõi\", \"handle\": \"@tenkenh\" }",
+      "when_to_use": "Clip kênh cá nhân / đời thường: mời theo dõi. handle chỉ khi người dùng đã cho tên kênh.",
+      "avoid_when": "Không bịa tên kênh: không biết thì bỏ handle." }
+  ],
+  "transitions": [
+    { "id": "che-mau", "name_vi": "Mảng màu che", "when_to_use": "Sang phần mới, năng động.", "avoid_when": "Giữa hai đoạn của cùng một câu nói." },
+    { "id": "khoi", "name_vi": "Dải màu so le", "when_to_use": "Sang phần mới, nhiều năng lượng (mở hộp, khuyến mãi).", "avoid_when": "Clip nhẹ nhàng." },
+    { "id": "mo-nhoe", "name_vi": "Mờ nhòe", "when_to_use": "Đổi cảnh nhẹ nhàng, clip đời thường.", "avoid_when": "-" },
+    { "id": "zoom-xuyen", "name_vi": "Zoom xuyên", "when_to_use": "Đi từ cảnh rộng vào cảnh cận sản phẩm/món.", "avoid_when": "Cảnh cận sang cảnh cận." },
+    { "id": "anh-sang", "name_vi": "Lóe sáng", "when_to_use": "Khoảnh khắc đẹp, ấm (món ăn, sản phẩm lộ ra).", "avoid_when": "Cảnh quá sáng sẵn." },
+    { "id": "quet", "name_vi": "Lia nhanh", "when_to_use": "Nhịp nhanh, chuyển ý.", "avoid_when": "Clip chậm, cảm xúc." },
+    { "id": "vong-tron", "name_vi": "Vòng tròn mở ra", "when_to_use": "Sang cảnh sản phẩm/chi tiết mới, vui mắt.", "avoid_when": "Giữa một câu nói." },
+    { "id": "rem", "name_vi": "Rèm dọc rơi xuống", "when_to_use": "Sang phần mới (ưu điểm, kết), clip quảng cáo.", "avoid_when": "Clip nhẹ nhàng." }
+  ],
+  "features": [
+    { "id": "callout", "call": "{ \"ten\": \"callout\", \"text\": \"chữ ngắn\", \"x\": 540, \"y\": 900 }", "when_to_use": "Mũi tên chỉ vào một chi tiết trên hình." },
+    { "id": "pinLabel", "call": "{ \"ten\": \"pinLabel\", \"text\": \"thông số\" }", "when_to_use": "Một thông số / nguồn gốc." },
+    { "id": "productTitle", "call": "{ \"ten\": \"productTitle\", \"text\": \"tên sản phẩm\", \"sub\": \"dòng phụ\" }", "when_to_use": "Tên sản phẩm lúc nó hiện rõ." },
+    { "id": "featureCarousel", "call": "{ \"ten\": \"featureCarousel\", \"items\": [\"ưu điểm 1\", \"ưu điểm 2\"] }", "when_to_use": "2-4 ưu điểm lướt qua." },
+    { "id": "sparkle", "call": "{ \"ten\": \"sparkle\" }", "when_to_use": "Lấp lánh trên bề mặt sản phẩm." },
+    { "id": "snow", "call": "{ \"ten\": \"snow\", \"dur\": 3.5 }", "when_to_use": "Tuyết rơi phủ cả khung: chỉ khi clip nói trời lạnh / mùa đông hoặc người dùng yêu cầu. Không đè chữ, được đặt cùng lúc với mở đầu.", "avoid_when": "Clip không nói gì về lạnh; không dùng mặc định cho mọi clip." },
+    { "id": "badge", "call": "{ \"ten\": \"badge\", \"text\": \"2 cỡ\" }", "when_to_use": "Nhãn dán ngôi sao 1-3 chữ (Mới về, 2 cỡ, Giảm 20%) - chỉ chữ có trong clip hoặc người dùng nói." },
+    { "id": "checklist", "call": "{ \"ten\": \"checklist\", \"items\": [\"điểm 1\", \"điểm 2\", \"điểm 3\"] }", "when_to_use": "Thẻ trắng 2-4 điểm, từng dấu tích bật ra (tính năng người nói kể)." }
+  ],
+  "note": "The cut underneath stays a hard cut: each transition peaks exactly on it and hides it. ffmpeg transitions (truot, zoom, nhay, mo, len) still work; use at most 4 transitions with effects per reel. No effect with text starts while the intro is on screen: the machine moves it to after the intro."
+}

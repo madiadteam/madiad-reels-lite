@@ -1,0 +1,34 @@
+/* overlays.css — styles for overlays.js. Fonts: the clip's own local Be Vietnam Pro + Space Mono. */
+.ov-giant { position: absolute; left: 0; width: 1080px; text-align: center; font-family: "Be Vietnam Pro", sans-serif; font-weight: 900;
+  font-size: 190px; line-height: 210px; letter-spacing: -.04em; paint-order: stroke fill; padding-top: .2em; margin-top: -.2em; }
+.ov-comment { position: absolute; width: 760px; display: flex; gap: 22px; align-items: flex-start; background: #fff; color: #16181d;
+  border-radius: 28px; padding: 24px 30px; box-shadow: 0 18px 40px rgba(0,0,0,.35); font-family: "Be Vietnam Pro", sans-serif; }
+.ov-comment i { flex: none; width: 84px; height: 84px; border-radius: 50%; background: #ffc928; display: flex; align-items: center;
+  justify-content: center; font-style: normal; font-weight: 900; font-size: 40px; overflow: hidden; }
+.ov-comment i img { width: 100%; height: 100%; object-fit: cover; }
+.ov-comment b { display: block; font-size: 32px; font-weight: 800; color: #5a5f6a; }
+.ov-comment p { margin-top: 6px; font-size: 44px; line-height: 56px; font-weight: 700; }
+.ov-prompt { position: absolute; left: 70px; width: 940px; min-height: 120px; display: flex; align-items: center; gap: 4px;
+  background: #1f2228; color: #fff; border: 3px solid #3a3f48; border-radius: 30px; padding: 22px 120px 22px 36px;
+  font-family: "Be Vietnam Pro", sans-serif; font-size: 42px; font-weight: 600; box-shadow: 0 16px 40px rgba(0,0,0,.4); }
+.ov-prompt .ovp-t { flex: 1; min-width: 0; white-space: pre-wrap; }
+.ovp-k { display: inline-block; width: 4px; height: 52px; background: #ffc928; }
+.ovp-go { position: absolute; right: 24px; top: 50%; margin-top: -36px; width: 72px; height: 72px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center; font-size: 40px; font-weight: 900; color: #fff; background: #9aa0a6; }
+.ov-voice { position: absolute; display: flex; align-items: center; gap: 18px; background: #fff; border-radius: 40px 40px 40px 8px;
+  padding: 20px 30px; box-shadow: 0 16px 36px rgba(0,0,0,.35); font-family: "Space Mono", monospace; }
+.ovv-play { width: 64px; height: 64px; border-radius: 50%; background: #16a34a; color: #fff; display: flex; align-items: center;
+  justify-content: center; font-size: 28px; }
+.ovv-w { display: flex; align-items: center; gap: 5px; height: 70px; }
+.ovv-w s { display: block; width: 7px; border-radius: 4px; background: #c8ccd2; text-decoration: none; }
+.ovv-l { font-size: 30px; font-weight: 700; color: #5a5f6a; }
+.ov-title { position: absolute; left: 70px; width: 940px; padding: 28px 40px 34px; background: #ffc928; color: #16181d;
+  font-family: "Be Vietnam Pro", sans-serif; box-shadow: 14px 14px 0 #16181d; }
+.ovt-k { display: block; font-family: "Space Mono", monospace; font-size: 34px; font-weight: 700; letter-spacing: .08em; }
+.ovt-t { display: block; margin-top: 8px; font-size: 92px; line-height: 104px; font-weight: 900; letter-spacing: -.03em; }
+.ov-list { position: absolute; width: 330px; padding: 22px 24px; background: rgba(18,20,24,.82); border-radius: 18px;
+  font-family: "Be Vietnam Pro", sans-serif; color: rgba(255,255,255,.55); }
+.ov-list b { display: block; font-family: "Space Mono", monospace; font-size: 22px; letter-spacing: .06em; color: #ffc928; margin-bottom: 10px; }
+.ov-list b em { font-style: normal; color: #fff; }
+.ovl-i { font-size: 30px; line-height: 44px; font-weight: 700; }
+.ovl-i.on { color: #fff; }

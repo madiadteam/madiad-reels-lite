@@ -1,0 +1,35 @@
+{
+ "id": "hong-sale",
+ "ten_vi": "Chữ nhấn trên nền hồng, tiêu đề Bungee",
+ "chu": {
+  "font": "Be Vietnam Pro ExtraBold",
+  "co": 92,
+  "mau": "FFFFFF",
+  "vien": 7,
+  "mau_vien": "2A0A18",
+  "y": 540,
+  "in_hoa": false,
+  "dam": false
+ },
+ "nhan": {
+  "kieu": "nen-mau",
+  "co": 100,
+  "mau": "FFFFFF",
+  "vien": 18,
+  "mau_vien": "FF3D7F"
+ },
+ "hieu_ung": "pop",
+ "tieu_de": {
+  "font": "Bungee",
+  "file": "Bungee-Regular.ttf"
+ },
+ "mg": {
+  "accent": "#ff3d7f",
+  "color": "#ffffff",
+  "nen": "#ff3d7f",
+  "chuyen": [
+   "#ff3d7f",
+   "#ffd1e0"
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "id": "in-hoa-go-chu",
+ "ten_vi": "In hoa đậm, hiện từng chữ theo lời nói, chữ nhấn gạch chân vàng",
+ "chu": {
+  "font": "Anton",
+  "co": 100,
+  "mau": "FFFFFF",
+  "vien": 6,
+  "mau_vien": "000000",
+  "y": 520,
+  "in_hoa": true,
+  "dam": false
+ },
+ "nhan": {
+  "kieu": "gach-chan",
+  "co": 100,
+  "mau": "FFD400",
+  "vien": 6,
+  "mau_vien": "000000"
+ },
+ "hieu_ung": "go-chu",
+ "tieu_de": {
+  "font": "Anton",
+  "file": "Anton-Regular.ttf"
+ },
+ "mg": {
+  "accent": "#ffd400",
+  "color": "#ffffff",
+  "nen": "#000000",
+  "chuyen": [
+   "#000000",
+   "#ffd400"
+  ]
+ }
+}

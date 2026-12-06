@@ -1,0 +1,35 @@
+{
+ "id": "do-vien-vang",
+ "ten_vi": "Đỏ viền vàng",
+ "chu": {
+  "font": "Be Vietnam Pro",
+  "co": 92,
+  "mau": "FFFFFF",
+  "vien": 8,
+  "mau_vien": "141414",
+  "y": 520,
+  "in_hoa": false,
+  "dam": true
+ },
+ "nhan": {
+  "kieu": "to-mau",
+  "co": 122,
+  "mau": "E61E2A",
+  "vien": 9,
+  "mau_vien": "FFD400"
+ },
+ "hieu_ung": "pop",
+ "tieu_de": {
+  "font": "Be Vietnam Pro Black",
+  "file": "BeVietnamPro-Black.ttf"
+ },
+ "mg": {
+  "accent": "#ffd400",
+  "color": "#ffffff",
+  "nen": "#e61e2a",
+  "chuyen": [
+   "#e61e2a",
+   "#ffd400"
+  ]
+ }
+}

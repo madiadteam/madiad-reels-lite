@@ -1,0 +1,35 @@
+{
+ "id": "tay-viet-am",
+ "ten_vi": "Chữ viết tay màu kem, hiện mờ dần",
+ "chu": {
+  "font": "Patrick Hand",
+  "co": 108,
+  "mau": "FFF4DC",
+  "vien": 12,
+  "mau_vien": "3A2414",
+  "y": 500,
+  "in_hoa": false,
+  "dam": false
+ },
+ "nhan": {
+  "kieu": "mau",
+  "co": 120,
+  "mau": "FFA43A",
+  "vien": 12,
+  "mau_vien": "3A2414"
+ },
+ "hieu_ung": "mo-dan",
+ "tieu_de": {
+  "font": "Pacifico",
+  "file": "Pacifico-Regular.ttf"
+ },
+ "mg": {
+  "accent": "#ffa43a",
+  "color": "#fff4dc",
+  "nen": "#3a2414",
+  "chuyen": [
+   "#ffa43a",
+   "#fff4dc"
+  ]
+ }
+}

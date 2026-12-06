@@ -1,0 +1,35 @@
+{
+ "id": "the-xanh",
+ "ten_vi": "Chữ nhấn trong thẻ xanh, trượt lên",
+ "chu": {
+  "font": "Chakra Petch",
+  "co": 92,
+  "mau": "FFFFFF",
+  "vien": 7,
+  "mau_vien": "0E1A2B",
+  "y": 560,
+  "in_hoa": false,
+  "dam": true
+ },
+ "nhan": {
+  "kieu": "nen-mau",
+  "co": 100,
+  "mau": "FFFFFF",
+  "vien": 18,
+  "mau_vien": "1E6FD9"
+ },
+ "hieu_ung": "truot-len",
+ "tieu_de": {
+  "font": "Chakra Petch",
+  "file": "ChakraPetch-Bold.ttf"
+ },
+ "mg": {
+  "accent": "#3fa9ff",
+  "color": "#ffffff",
+  "nen": "#1e6fd9",
+  "chuyen": [
+   "#1e6fd9",
+   "#0e1a2b"
+  ]
+ }
+}
