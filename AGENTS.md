@@ -40,7 +40,9 @@ bạn tự xem lại ảnh bìa và vài khung hình → báo người dùng cli
 
 - **Clip gốc chỉ đọc**: không sửa, không xoá, không đổi tên, không chuyển chỗ clip của người dùng.
 - Chỉ ghi vào `lam-viec/` và `thanh-pham/` trong repo (và nơi người dùng chỉ định rõ để xuất clip).
-- **Không tải clip, chữ hay dữ liệu của người dùng lên bất kỳ đâu.** Mọi thứ chạy trên máy này.
+- **Không tải clip, chữ hay dữ liệu của người dùng lên bất kỳ đâu.** Bộ công cụ chạy trên máy này. Riêng bạn có đọc
+  khung hình và bản chép lời của clip, nên phần đó đi qua nhà cung cấp AI của bạn. Người dùng hỏi clip có rời máy
+  không → nói đúng như vậy, đừng nói «không có gì rời máy».
 - Không bịa giá, khuyến mãi, số điện thoại, địa chỉ, thông số sản phẩm. Chữ trên clip chỉ lấy từ: lời trong clip,
   chữ đọc được trên sản phẩm/bao bì, hoặc điều người dùng nói. Thiếu thứ không đoán được → hỏi **một** câu ngắn.
 - Nhạc và tiếng động chỉ lấy từ `am-thanh/` (đều CC0, xem `docs/NGUON-GIAY-PHEP.md`). Không tải nhạc ở nơi khác

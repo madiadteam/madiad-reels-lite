@@ -2,8 +2,9 @@
 
 Bộ này biến AI trên máy bạn (Codex, Claude Code hoặc AI lập trình tương tự) thành người dựng clip: bạn bỏ clip quay
 thô vào một thư mục, nói một câu, AI tự xem clip, viết kịch bản, dựng clip dọc 9:16 có hiệu ứng, phụ đề, tiếng động,
-nhạc nền, tự kiểm chất lượng rồi đưa clip xong ra thư mục `thanh-pham/`. Mọi thứ chạy trên máy bạn: clip không rời
-máy, không ai dựng hộ.
+nhạc nền, tự kiểm chất lượng rồi đưa clip xong ra thư mục `thanh-pham/`. Clip được dựng ngay trên máy bạn, không ai
+dựng hộ; bộ công cụ không tải clip lên đâu cả. AI bạn dùng có đọc ảnh chụp từng cảnh và bản chép lời nói trong clip
+để lên kịch bản, nên phần đó đi qua nhà cung cấp AI ấy, theo điều khoản của họ.
 
 Mục lục: 1 Cách làm việc · 2 AI xem và hiểu clip trước khi dựng · 3 Hiệu ứng có sẵn · 4 Phụ đề và kiểu chữ ·
 5 Âm thanh · 6 AI ghi nhớ khẩu vị của bạn · 7 Kiểm chất lượng tự động · 8 Chọn hiệu ứng theo số · 9 Học cách làm từ
@@ -20,7 +21,8 @@ clip mẫu · 10 Logo · 11 Cài đặt · 12 Mọi công cụ · 13 Câu mẫu 
    `thanh-pham/<tên>-thumbnail.jpg` để đăng.
 4. Muốn đổi gì thì nói («chữ to hơn», «đổi nhạc vui hơn», «chuyển cảnh số 7»); thích thì nói thêm «lưu lại».
 
-Clip gốc chỉ được đọc, không bao giờ bị sửa, xoá hay tải lên mạng. Một clip mất khoảng 1–10 phút tuỳ máy.
+Clip gốc chỉ được đọc, không bao giờ bị sửa hay xoá; bộ công cụ không tải clip lên mạng. Một clip mất khoảng 1–10
+phút tuỳ máy.
 
 ## 2. AI xem và hiểu clip trước khi dựng
 

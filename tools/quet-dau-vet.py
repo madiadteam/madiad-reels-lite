@@ -50,7 +50,6 @@ MAU = [
     ("may-noi-bo", re.compile(r"(\btailscale\b|\.ts\.net\b|\.local\b(?!host)|claude\.ai/code|Claude-Session|\bsession[_ -]?id\b"
                               r"|\blocalhost:\d{2,5}\b|\bssh [a-z0-9_-]+@)", re.I)),
     ("ma-dinh-danh", re.compile(r"\b[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\b", re.I)),
-    ("so-hang-so", re.compile(r"\b(row|hàng sổ|ledger|PR)\s*#?\s*[0-9a-f]{6,8}\b|\b[a-z][a-z0-9-]+#\d+\b", re.I)),
     ("gia-tien", re.compile(r"\b\d{1,3}(?:[.,]\d{3})+\s*(?:đ|₫|vnđ|vnd|đồng)(?!\w)|\b\d{4,}\s*(?:đ|₫|vnđ|vnd|đồng)(?!\w)"
                           r"|\b\d+(?:[.,]\d+)?\s*(?:triệu|tr|nghìn|ngàn|k)\s*(?:đ|đồng|vnđ)?\b(?=[^\n]{0,20}(giá|phí|đồng|tháng|gói))"
                           r"|\$\s?\d+(?:[.,]\d+)?|\b\d+(?:[.,]\d+)?\s?(?:usd|USD)\b", re.I)),
@@ -68,7 +67,7 @@ CHO_PHEP = {
 }
 # mẫu GIẢ trong bài kiểm máy quét (mọi bản của tests/test_bo.py, cả trong lịch sử): đã đọc từng giá trị
 for _f in ("/Users/ai-do", "ten@congty.vn", "0912 345 678", "100.64.1.2", "3f2a9c1e-1111-2222-3333-444455556666",
-           "row 4806336a", "row 1234abcd", "1.500.000đ", "500000đ", "8.8.4.4", "2001:db8::1", "ai@congty.vn", ".ts.net",
+           "1.500.000đ", "500000đ", "8.8.4.4", "2001:db8::1", "ai@congty.vn", ".ts.net",
            "D:\\khach", "t@users.noreply.github.com"):
     CHO_PHEP.add(("tests/test_bo.py", _f))
 # danh tính git được phép: đúng từng cặp (tên, email), không theo mẫu — mọi danh tính khác trong lịch sử là một chỗ thấy

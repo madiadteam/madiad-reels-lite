@@ -375,7 +375,7 @@ class QuetDauVet(unittest.TestCase):
         d = Path(tempfile.mkdtemp(dir=TMP))
         khoa = "s" + "k-" + "abcdefghij" * 2
         mau = ["/Users/ai-do/clip", khoa, "ten@congty.vn", "0912 345 678", "100.64.1.2", "may-a.tail1234.ts.net",
-               "3f2a9c1e-1111-2222-3333-444455556666", "row 1234abcd", "giá 1.500.000đ", "D:\\khach\\clip.mp4",
+               "3f2a9c1e-1111-2222-3333-444455556666", "giá 1.500.000đ", "D:\\khach\\clip.mp4",
                "Cửa hàng Ẩn Danh", "8.8.4.4", "2001:db8::1", "giá 500000đ"]
         khoa2 = "gh" + "p_" + "Z" * 30
         (d / "a.md").write_text("\n".join(mau + ["x" * 5000 + " " + khoa2, "ai@congty.vn và example.com"]), encoding="utf-8")
@@ -383,13 +383,13 @@ class QuetDauVet(unittest.TestCase):
         r = subprocess.run([sys.executable, str(GOC / "tools/quet-dau-vet.py"), "--thu-muc", str(d), "--tu", str(d / "tu.txt")],
                            capture_output=True, text=True)
         self.assertEqual(r.returncode, 1)
-        for loai in ("duong-dan-may", "khoa", "email", "so-dien-thoai", "ip", "may-noi-bo", "ma-dinh-danh", "so-hang-so",
+        for loai in ("duong-dan-may", "khoa", "email", "so-dien-thoai", "ip", "may-noi-bo", "ma-dinh-danh",
                      "gia-tien", "o-dia-windows", "tu-cam"):
             self.assertIn(f": {loai}:", r.stdout, loai)
         for frag in ("8.8.4.4", "2001:db8::1", "500000đ", "ai@congty.vn"):
             self.assertIn(frag, r.stdout, frag)
-        self.assertIn("a.md:15: khoa:", r.stdout)  # khoá ở cuối một dòng rất dài
-        self.assertIn("a.md:16: email:", r.stdout)  # email đứng cạnh một tên miền được phép vẫn bị bắt
+        self.assertIn("a.md:14: khoa:", r.stdout)  # khoá ở cuối một dòng rất dài
+        self.assertIn("a.md:15: email:", r.stdout)  # email đứng cạnh một tên miền được phép vẫn bị bắt
 
     def test_bat_duoc_khoa_chi_co_trong_commit_gop(self):
         d = Path(tempfile.mkdtemp(dir=TMP))
@@ -597,7 +597,7 @@ class TaiLieu(unittest.TestCase):
             self.assertIn(f"python3 reels.py {lenh}", hd, lenh)
 
     def test_lien_ket_noi_bo_ton_tai(self):
-        for md in [GOC / "README.md", GOC / "AGENTS.md", *(GOC / "docs").glob("*.md"), *(GOC / "skills").rglob("*.md")]:
+        for md in [GOC / "README.md", GOC / "README.vi.md", GOC / "AGENTS.md", *(GOC / "docs").glob("*.md"), *(GOC / "skills").rglob("*.md")]:
             for link in re.findall(r"\]\(([^)#:]+)\)", md.read_text(encoding="utf-8")):
                 self.assertTrue((md.parent / link).exists(), f"{md.name}: {link}")
 

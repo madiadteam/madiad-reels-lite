@@ -1,59 +1,75 @@
-# Bộ làm reels bằng AI — miễn phí
+# MADIAD Reels Lite
 
-Đưa link repo này cho AI trên máy bạn (Codex, Claude Code…), AI tự cài, rồi chỉ cần nói
-**«Làm reels từ mấy clip trong thư mục này»** là có clip dọc 9:16 đăng TikTok / Reels / Shorts: có ảnh bìa, mở đầu
-bắt mắt, phụ đề động, hiệu ứng giới thiệu sản phẩm, chuyển cảnh, tiếng động, nhạc nền và cảnh kết mời theo dõi.
+Turn raw phone clips into a finished 9:16 video for TikTok, Reels or Shorts. An AI coding assistant on your computer (Claude Code, Codex or similar) watches the clips, writes the edit plan and runs the kit.
 
-![Bảng 40 hiệu ứng đánh số](mau/BANG-HIEU-UNG.jpg)
+[Tiếng Việt](README.vi.md)
 
-- **Kho âm thanh miễn phí đi kèm**: 85 tiếng hiệu ứng + 10 bản nhạc nền, tất cả CC0 — dùng cho clip bán hàng, không
-  lo bị tắt tiếng vì bản quyền.
-- **40 hiệu ứng đánh số**: xem clip mẫu `mau/BANG-HIEU-UNG.mp4` rồi nói «mở đầu số 2, chữ kiểu số 5».
-- **AI tự xem clip trước khi dựng**: hiểu clip có gì, tự viết kịch bản, tự kiểm chất lượng.
-- **Nhớ khẩu vị của bạn**: nói «chữ to hơn, lưu lại» — lần sau tự làm vậy.
-- **Học cách làm từ clip mẫu**: gửi link một clip bạn thích, AI lưu thành «cách làm» để dùng lại.
-- **Chạy trên máy bạn**: clip không bị tải lên đâu cả.
+![Board of 40 numbered effects](mau/BANG-HIEU-UNG.jpg)
 
-## Bắt đầu trong 3 bước
+## What it does
 
-1. Mở AI lập trình trên máy (ví dụ [Codex](https://developers.openai.com/codex) hoặc
-   [Claude Code](https://claude.com/claude-code)) trong một thư mục trống.
-2. Dán câu này: **«Cài bộ làm reels này giúp tôi: https://github.com/madiadteam/madiad-reels-lite»**.
-   AI tự tải về, cài những gì còn thiếu (có thể nhờ bạn chạy một lệnh cài đặt), và dựng thử một clip từ clip mẫu.
-   Lần đầu mất khoảng 5–15 phút.
-3. Chép clip quay thô của bạn vào một thư mục và nói: **«Làm reels từ mấy clip trong thư mục Videos/noi-com»**.
-   Clip xong nằm ở thư mục `thanh-pham/`, kèm ảnh bìa để đăng.
+- Builds a 1080×1920, 30 fps video with a thumbnail, an animated opening, captions, transitions, sound effects, background music and a closing card
+- Includes 40 numbered effects, 85 sound effects and 10 music tracks
+- Checks each video for size, length, loudness and required elements before handing it over
+- Remembers your preferences for the next video
+- Measures a public sample clip so the assistant can save its style
 
-## Nói gì với AI
+## Install
 
-| Muốn | Nói |
-|---|---|
-| Làm clip | «Làm reels từ 3 clip này» · «Dựng clip quảng cáo nồi cơm, kết bằng tên cửa hàng Bếp Nhà Lan, 12 Hoa Hồng» |
-| Chọn hiệu ứng | «Mở đầu số 2, chữ kiểu số 5, chuyển cảnh số 7» |
-| Sửa | «Chữ to hơn» · «Nói nhanh lên chút» · «Đổi nhạc vui hơn» · «Ngắn lại còn 20 giây» |
-| Ghi nhớ | «Từ giờ luôn dùng chữ kiểu số 5, lưu lại» · «Em đang nhớ những gì?» |
-| Học cách làm | «Xem clip này rồi lưu lại cách làm, gọi là kiểu bếp nướng: <link>» |
-| Logo | «Đây là logo cửa hàng, lưu lại để clip nào cũng gắn» |
+You need macOS, Windows or Linux, Python 3.8 or later, ffmpeg, Node.js 22 or later, and about 1 GB of free disk space. Installing needs an internet connection.
 
-## Cần gì
+With an assistant, open it in an empty folder and say:
 
-- Máy macOS, Windows hoặc Linux; một AI lập trình chạy được lệnh trên máy (ChatGPT/Claude trên web không chạy được).
-- AI sẽ tự cài: Python 3.8+, ffmpeg, Node.js 22+ và một trình duyệt ẩn để vẽ hiệu ứng. Tuỳ chọn: nhận lời nói thành
-  chữ (faster-whisper) để làm phụ đề từ giọng trong clip; yt-dlp để học từ link.
-- Khoảng 1 GB trống. Mạng chỉ cần lúc cài.
+> Install this reels kit for me: https://github.com/madiadteam/madiad-reels-lite
 
-## Tài liệu
+By hand:
 
-- [Hướng dẫn đầy đủ](docs/HUONG-DAN.md): cách làm việc, mọi hiệu ứng, phụ đề, âm thanh, ghi nhớ, kiểm chất lượng,
-  học cách làm, logo, cài đặt, mọi công cụ, câu mẫu, giới hạn, khi có lỗi.
-- [Bảng số hiệu ứng](docs/BANG-HIEU-UNG.md) · [Cách AI viết kế hoạch dựng](docs/KE-HOACH.md)
-- [Nguồn và giấy phép từng file nhạc, tiếng động, phông chữ](docs/NGUON-GIAY-PHEP.md)
-- Cho AI: [AGENTS.md](AGENTS.md), [skills/](skills/)
+```bash
+git clone https://github.com/madiadteam/madiad-reels-lite
+cd madiad-reels-lite
+python3 reels.py kiem   # check: lists what is missing and how to install it
+python3 reels.py cai    # install the effects renderer (Hyperframes and GSAP from npm) and a headless browser
+python3 reels.py kiem   # must end with SAN SANG (ready)
+```
 
-## Giấy phép
+## Use
 
-Mã nguồn: MIT ([LICENSE](LICENSE)). Nhạc, tiếng động, clip mẫu: CC0 1.0. Phông chữ: SIL Open Font License 1.1 (bản
-giấy phép trong `phong-chu/ttf/`). Hyperframes (Apache-2.0) và GSAP (giấy phép miễn phí của GreenSock) được tải từ npm
-về máy bạn khi cài, không nằm trong repo. Chi tiết: [docs/NGUON-GIAY-PHEP.md](docs/NGUON-GIAY-PHEP.md).
+Ask your assistant, for example:
 
-Làm bởi [MADIAD](https://madiad.com).
+> Make a reel from the clips in Videos/rice-cooker. Captions in English. End with our shop name.
+
+Or build a test video from the included sample clips:
+
+```bash
+python3 reels.py nhanh mau/hop-thuy-tinh.mp4 mau/noi-com.mp4 mau/nguoi-gioi-thieu.mp4 \
+  --ten sample --tieu-de "New kitchen range|see it now" \
+  --chu "Glass food box|Rice cooker|Soft rice|Keeps food fresh|Easy every day" \
+  --ket "Your Shop|Your address" --theo-doi "Follow for more"
+```
+
+The video and its thumbnail land in `thanh-pham/`. Command names are Vietnamese: `kiem` check, `cai` install, `doc` read a clip, `dung` build from a plan, `nhanh` quick build, `kiem-tra` check a video, `hoc` learn from a sample. For English speech, run `python3 reels.py doc <clip> --ngon-ngu en`.
+
+Turning speech into captions is optional and needs `faster-whisper`; downloading a sample clip from a link needs `yt-dlp`.
+
+## What it does not do
+
+- It does not work with a chat assistant in a web page: the assistant must be able to run commands on your computer
+- It has no synthetic voiceover, background removal or face tracking
+- It does not post to social networks
+- Fonts and effects were designed for Vietnamese. English works; non-Latin scripts are untested
+- Tested on macOS (Apple Silicon) and Debian Linux; not tested on a Windows machine
+- The full guide, the effect list and the assistant instructions are written in Vietnamese
+
+## Your footage
+
+The kit edits on your computer and does not upload your clips. Your AI assistant does read still frames and transcript text to plan the edit, so those reach the assistant's provider under its terms. Original clips are only read.
+
+## Documentation
+
+[Full guide](docs/HUONG-DAN.md) · [Effect list](docs/BANG-HIEU-UNG.md) · [Edit plan format](docs/KE-HOACH.md) · [Sources and licences](docs/NGUON-GIAY-PHEP.md) · [Assistant instructions](AGENTS.md)
+
+## Licence
+
+Code: MIT ([LICENSE](LICENSE)). Music, sound effects and sample clips: CC0 1.0. Fonts: SIL Open Font License 1.1. Hyperframes (Apache-2.0) and GSAP (GreenSock no-charge licence) are downloaded from npm during installation and are not part of this repository.
+
+Made by [MADIAD](https://madiad.com/en/capabilities).
