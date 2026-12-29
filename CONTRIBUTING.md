@@ -12,6 +12,11 @@ and guides use Vietnamese names and text; you can send changes in English.
    `python3 -m unittest discover -s tests` and `python3 tools/quet-dau-vet.py`.
 5. Open a pull request to `main` and fill in the form.
 
+## Finding something to work on
+
+Look at the open issues, or bring your own idea. An issue with the label `set aside for interns` is kept for
+the interns of MADIAD's program: you are welcome to comment there, but please do not start on it.
+
 ## What gets checked
 
 - **check**: the tests, and a scan for things that must not be published (machine paths, keys, email
