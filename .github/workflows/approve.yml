@@ -1,0 +1,36 @@
+# A maintainer starts this to approve a pull request whose branch is in this repository, after its
+# required checks passed (see .github/scripts/approve.py). Pull requests from forks are refused.
+#
+#   gh workflow run approve.yml --ref main -f pr=<number> -f head=<full commit id>
+name: approve
+
+on:
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: Pull request number
+        required: true
+        type: string
+      head:
+        description: Full commit id of the pull request head
+        required: true
+        type: string
+
+permissions:
+  contents: read
+  pull-requests: write
+  checks: read
+
+jobs:
+  approve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 .github/scripts/approve.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ inputs.pr }}
+          HEAD_SHA: ${{ inputs.head }}

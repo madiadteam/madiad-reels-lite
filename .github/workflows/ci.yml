@@ -1,0 +1,27 @@
+# Runs on every push and pull request: the tests of the kit and the scan for things that must not be
+# published. It uses no secret.
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg
+      - run: python3 -m unittest discover -s tests
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+      - run: python3 tools/quet-dau-vet.py
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'

@@ -1,0 +1,30 @@
+# Looks at every pull request for changes that need a careful read (see
+# .github/scripts/check_contribution.py).
+#
+# pull_request_target runs this workflow and the script from the BASE branch. The job never checks
+# out or runs the pull request itself: it only reads it through the API. It uses no repository secret
+# and its token cannot write. Do not add a step that fetches or runs code from the pull request.
+name: security-check
+
+on:
+  pull_request_target:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  security-check:
+    name: security-check
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 .github/scripts/check_contribution.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'

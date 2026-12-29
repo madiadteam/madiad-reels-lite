@@ -6,6 +6,7 @@ tên tác giả, lời commit, tên nhánh.
 
     python3 tools/quet-dau-vet.py                  # quét các file git đang theo dõi (hoặc mọi file nếu không có git)
     python3 tools/quet-dau-vet.py --git            # thêm toàn bộ lịch sử git
+    python3 tools/quet-dau-vet.py --git --already-public <rev>   # like --git, but only for what is new after <rev>
     python3 tools/quet-dau-vet.py --tu tu-cam.txt  # thêm danh sách từ cấm riêng (mỗi dòng một từ; không đưa file này lên git)
     python3 tools/quet-dau-vet.py --thu-muc <dir>  # quét một thư mục khác
 
@@ -17,6 +18,12 @@ và ít nhầm: đường dẫn máy, khoá, email, tên máy nội bộ, UUID, 
 
 Tác giả và người commit của mọi commit phải đúng một cặp (tên, email) trong DANH_TINH_GIT (người commit còn được là
 GitHub <noreply@github.com>, khi GitHub tạo commit gộp); mọi danh tính khác là một chỗ thấy, kể cả email noreply khác.
+
+--already-public <rev>: commits reachable from <rev> are already on the public main branch. Nothing about them can be
+taken back, and a contributor's commit carries the contributor's own name and message (for example a Co-Authored-By
+line), so their author, committer, message and old files are not read. Every newer commit is checked in full: its
+author, its message and its WHOLE tree, including files that did not change and are public already. The files on disk
+are always scanned.
 
 Ngoại lệ chỉ có một dạng: cặp chính xác (file, đoạn khớp) trong CHO_PHEP bên dưới — email tác giả phông trong giấy
 phép của chính phông đó, mẫu giả của bài kiểm máy quét. Không có ngoại lệ theo thư mục, theo dòng hay theo blob.
@@ -272,18 +279,20 @@ def quet_stage(goc, tu_cam, thay):
         quet_blob(goc, sha, path, f"{path} (bản đã git add)", tu_cam, thay)
 
 
-def quet_git(goc, tu_cam, thay):
-    for dong in git_chay(goc, "log", "--all", "--format=%an%x00%ae%x00%cn%x00%ce").splitlines():
+def quet_git(goc, tu_cam, thay, already_public=None):
+    # every commit, or with --already-public only those not reachable from it
+    moi = ["--all", "--not", already_public] if already_public else ["--all"]
+    for dong in git_chay(goc, "log", "--format=%an%x00%ae%x00%cn%x00%ce", *moi, "--").splitlines():
         an, ae, cn, ce = dong.split("\0")
         if (an, ae) not in DANH_TINH_GIT:
             thay.append(("(git: tác giả)", 0, "danh-tinh-git", f"{an} <{ae}>"))
         if (cn, ce) not in DANH_TINH_GIT | NGUOI_COMMIT_GITHUB:
             thay.append(("(git: người commit)", 0, "danh-tinh-git", f"{cn} <{ce}>"))
-    quet_dong(git_chay(goc, "log", "--all", "--format=%s%n%b"), tu_cam, "(git: lời commit)", thay)
+    quet_dong(git_chay(goc, "log", "--format=%s%n%b", *moi, "--"), tu_cam, "(git: lời commit)", thay)
     quet_dong(git_chay(goc, "for-each-ref", "--format=%(refname)"), tu_cam, "(git: tên nhánh, thẻ)", thay)
     # mọi cặp (tên, nội dung) của mọi commit, kể cả commit gộp: đọc cây từng commit, không suy từ patch
     da_ten, da_doc = set(), set()
-    for c in git_chay(goc, "rev-list", "--all").split():
+    for c in git_chay(goc, "rev-list", *moi, "--").split():
         for muc in git_chay(goc, "ls-tree", "-r", "-z", "--full-tree", c).split("\0"):
             if not muc:
                 continue
@@ -298,7 +307,7 @@ def quet_git(goc, tu_cam, thay):
             quet_blob(goc, sha, path, f"{path} (git blob {sha[:8]})", tu_cam, thay)
 
 
-def quet(goc, tu_cam, git=False):
+def quet(goc, tu_cam, git=False, already_public=None):
     thay = []
     for p in ds_file(goc):
         if not p.is_file():
@@ -314,7 +323,7 @@ def quet(goc, tu_cam, git=False):
         if (goc / ".git").exists():
             quet_stage(goc, tu_cam, thay)
             if git:
-                quet_git(goc, tu_cam, thay)
+                quet_git(goc, tu_cam, thay, already_public)
     except RuntimeError as e:
         thay.append(("(git)", 0, "loi-quet", str(e)))
     seen, out = set(), []
@@ -331,8 +340,10 @@ def main():
     ap.add_argument("--thu-muc", default=str(GOC))
     ap.add_argument("--tu", help="file danh sách từ cấm riêng (không đưa lên git)")
     ap.add_argument("--git", action="store_true", help="quét cả lịch sử git")
+    ap.add_argument("--already-public", metavar="REV",
+                    help="with --git: read only the commits not reachable from REV (those are already public)")
     a = ap.parse_args()
-    thay = quet(Path(a.thu_muc).resolve(), doc_tu_cam(a.tu), a.git)
+    thay = quet(Path(a.thu_muc).resolve(), doc_tu_cam(a.tu), a.git, a.already_public)
     for nguon, i, loai, frag in thay:
         print(f"{nguon}:{i}: {loai}: {frag[:120]}")
     print("SACH" if not thay else f"THAY {len(thay)} CHO")
