@@ -68,6 +68,10 @@ The kit edits on your computer and does not upload your clips. Your AI assistant
 
 [Full guide](docs/HUONG-DAN.md) · [Effect list](docs/BANG-HIEU-UNG.md) · [Edit plan format](docs/KE-HOACH.md) · [Sources and licences](docs/NGUON-GIAY-PHEP.md) · [Assistant instructions](AGENTS.md)
 
+## Contributing
+
+You can send a change: read [CONTRIBUTING.md](CONTRIBUTING.md) first.
+
 ## Licence
 
 Code: MIT ([LICENSE](LICENSE)). Music, sound effects and sample clips: CC0 1.0. Fonts: SIL Open Font License 1.1. Hyperframes (Apache-2.0) and GSAP (GreenSock no-charge licence) are downloaded from npm during installation and are not part of this repository.

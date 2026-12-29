@@ -52,6 +52,10 @@ bắt mắt, phụ đề động, hiệu ứng giới thiệu sản phẩm, chuy
 - [Nguồn và giấy phép từng file nhạc, tiếng động, phông chữ](docs/NGUON-GIAY-PHEP.md)
 - Cho AI: [AGENTS.md](AGENTS.md), [skills/](skills/)
 
+## Góp mã
+
+Bạn gửi được thay đổi: đọc [CONTRIBUTING.md](CONTRIBUTING.md) (tiếng Anh) trước nhé.
+
 ## Giấy phép
 
 Mã nguồn: MIT ([LICENSE](LICENSE)). Nhạc, tiếng động, clip mẫu: CC0 1.0. Phông chữ: SIL Open Font License 1.1 (bản
